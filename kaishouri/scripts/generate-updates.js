@@ -10,7 +10,7 @@ const dirs = fs.readdirSync(ficRoot)
 const updates = {}
 
 
-const repoRoot = path.resolve(process.cwd(), '../..') // repo-root
+const repoRoot = path.resolve(process.cwd(), '../..')
 
 function getFirstCommitDate(filePath) {
   try {
@@ -22,7 +22,6 @@ function getFirstCommitDate(filePath) {
     )
     const lines = stdout.trim().split('\n').filter(Boolean)
     if (lines.length === 0) return null
-    // git log zwraca od najnowszego, więc ostatnia linia = pierwszy commit
     return new Date(lines[lines.length - 1])
   } catch (e) {
     console.error('git log error:', e)

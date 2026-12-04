@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState } from "react";
 
 export type FontSizeControls = {
-  fontSize: number; // w rem, 1 = 100%
+  fontSize: number;
   onIncrease: () => void;
   onDecrease: () => void;
   canIncrease: boolean;
