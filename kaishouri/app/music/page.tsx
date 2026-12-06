@@ -46,14 +46,22 @@ Z każdą kolejną porażką Feliks utwierdza się w przekonaniu, że matczyne �
           thumbnail="/playlists/paragraf.png"
           spotifyUrl="https://open.spotify.com/playlist/5L4hi9GttZysSDpQW2nmbu?si=-aP2TizORmSBBjTkK33TUQ"
         />
-               <YoutubePlaylistCard
+        <YoutubePlaylistCard
           url="https://youtube.com/playlist?list=PLWVe4SHUhp80&si=2pCVYUVhPOJb5-hP"
           title="Pahonia & Vytis"
           description="LietBela"
           trackCount={27}
           thumbnail="/playlists/lietbela.png"
           spotifyUrl="https://open.spotify.com/embed/playlist/5FczYxKPdUWZbgS0aLL0Ss?utm_source=generator"
-        /> 
+        />
+          <YoutubePlaylistCard
+          url="https://www.youtube.com/playlist?list=PLDc9oMhJjABs"
+          title="1000 lat szaleństwa - Hetalia Polska fever dream"
+          description="Wszyscy mamy 44 stopnie gorączki. Nie zadawaj pytań."
+          trackCount={77}
+          thumbnail="/playlists/1000.png"
+          spotifyUrl="https://open.spotify.com/playlist/7eTA4O8I805ymzEsEoI3LC?si=7095d609af2f49b9"
+        />
       </div>
     </div>
   );
